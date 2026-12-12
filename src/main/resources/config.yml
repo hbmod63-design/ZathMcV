@@ -1,0 +1,28 @@
+throttle:
+  enabled: true
+  commands-per-tick: 3
+  max-queue-per-player: 20
+
+restart-countdown: 10
+warp-delay: 5
+warp-actionbar: "&aTeleport in &f%seconds% seconds &7Don't Move"
+key-message: "&a%player% &7gave everyone &f%amount%x %key% &7key!"
+
+keyall:
+  - "crates givekeyall Gear 1"
+  - "crates givekeyall Afk 3"
+  - "crates givekeyall Mine 3"
+  - "crates givekeyall Money 2"
+
+keyallop:
+  - "crates givekeyall Gear 3"
+  - "crates givekeyall Afk 5"
+  - "crates givekeyall Mine 6"
+  - "crates givekeyall Money 5"
+  - "crates givekeyall Koth 1"
+
+movement-guard:
+  enabled: true
+  void-rescue: true
+  void-disabled-worlds:
+    - world_the_end
