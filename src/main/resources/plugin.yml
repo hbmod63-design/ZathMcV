@@ -1,0 +1,30 @@
+name: ZathMcVaults
+version: '1.0'
+main: me.zathmc.vaults.ZathMcVaults
+api-version: '1.21'
+
+commands:
+  zrestart: {permission: zathmc.admin}
+  zkeyall: {permission: zathmc.admin}
+  zkeyallop: {permission: zathmc.admin}
+  zkey: {permission: zathmc.admin}
+  zsend: {permission: zathmc.admin}
+  makewarp: {permission: zathmc.admin}
+  remwarp: {permission: zathmc.admin}
+  warp: {permission: zathmc.warp}
+  pv: {}
+
+permissions:
+  zathmc.admin: {default: op}
+  zathmc.warp: {default: true}
+  zathmc.guard.bypass: {default: false}
+  zathmc.pv.1: {default: op}
+  zathmc.pv.2: {default: op}
+  zathmc.pv.3: {default: op}
+  zathmc.pv.4: {default: op}
+  zathmc.pv.5: {default: op}
+  zathmc.pv.6: {default: op}
+  zathmc.pv.7: {default: op}
+  zathmc.pv.8: {default: op}
+  zathmc.pv.9: {default: op}
+  zathmc.pv.10: {default: op}
